@@ -1,6 +1,6 @@
 # Deep Neuro-Fuzzy Classification of Psychological Stress Using Multimodal Sensor Data
 
-**Author:** Parto Eshraghi Varnamkhasti  
+**Author:** Parto Eshraghi  
 **Course:** Fuzzy Control (Graduate Project) — Amirkabir University of Technology (AUT)  
 
 ---
