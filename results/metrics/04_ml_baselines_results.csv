@@ -1,0 +1,9 @@
+Protocol,Model,Modality,Accuracy,Balanced_Acc,Macro_Precision,Macro_Recall,Macro_F1,ROC_AUC_OvR
+LOSO (Honest),SVM (RBF),ECG,78.6,76.88,73.61,76.88,74.66,90.44
+LOSO (Honest),Random Forest,ECG,80.71,71.77,76.77,71.77,73.35,90.55
+LOSO (Honest),SVM (RBF),EDA,77.74,72.86,71.26,72.86,71.92,86.35
+LOSO (Honest),Random Forest,EDA,80.33,73.93,73.77,73.93,73.84,89.39
+LOSO (Honest),SVM (RBF),ECG + EDA,85.32,83.92,80.74,83.92,81.96,93.22
+LOSO (Honest),Random Forest,ECG + EDA,84.74,77.45,81.01,77.45,78.71,92.17
+Random 5-Fold (Leaky),SVM (RBF),ECG + EDA,84.84,83.91,81.01,83.91,81.85,94.74
+Random 5-Fold (Leaky),Random Forest,ECG + EDA,94.91,91.34,95.14,91.34,92.94,99.31

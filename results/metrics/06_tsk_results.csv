@@ -1,0 +1,4 @@
+Protocol,Model,Modality,Accuracy,Balanced_Acc,Macro_Precision,Macro_Recall,Macro_F1,ROC_AUC_OvR
+LOSO (Honest),TSK-HDAMF (K=6),ECG,78.98,75.82,73.68,75.82,74.44,89.17
+LOSO (Honest),TSK-HDAMF (K=6),EDA,76.49,71.52,70.0,71.52,70.52,84.96
+LOSO (Honest),TSK-HDAMF (K=6),ECG + EDA,86.85,83.95,82.3,83.95,83.04,92.28

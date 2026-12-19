@@ -1,0 +1,20 @@
+# Ignore raw and large data files
+data/raw/
+*.pkl
+*.zip
+*.edf
+*.bdf
+
+# Ignore Python & Jupyter cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore large saved model weights
+results/models/*.pt
+results/models/*.pth
+results/models/*.joblib
+
+# OS files
+.DS_Store
+Thumbs.db

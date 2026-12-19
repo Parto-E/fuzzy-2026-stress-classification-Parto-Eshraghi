@@ -1,0 +1,18 @@
+Protocol,Model,Modality,Accuracy,Balanced_Acc,Macro_Precision,Macro_Recall,Macro_F1,ROC_AUC_OvR
+LOSO (Honest),SVM (RBF),ECG,78.6,76.88,73.61,76.88,74.66,90.44
+LOSO (Honest),Random Forest,ECG,80.71,71.77,76.77,71.77,73.35,90.55
+LOSO (Honest),SVM (RBF),EDA,77.74,72.86,71.26,72.86,71.92,86.35
+LOSO (Honest),Random Forest,EDA,80.33,73.93,73.77,73.93,73.84,89.39
+LOSO (Honest),SVM (RBF),ECG + EDA,85.32,83.92,80.74,83.92,81.96,93.22
+LOSO (Honest),Random Forest,ECG + EDA,84.74,77.45,81.01,77.45,78.71,92.17
+Random 5-Fold (Leaky),SVM (RBF),ECG + EDA,84.84,83.91,81.01,83.91,81.85,94.74
+Random 5-Fold (Leaky),Random Forest,ECG + EDA,94.91,91.34,95.14,91.34,92.94,99.31
+LOSO (Honest),MLP (PyTorch),ECG,77.06,75.12,72.3,75.12,73.01,89.99
+LOSO (Honest),MLP (PyTorch),EDA,76.78,72.89,70.81,72.89,71.5,87.09
+LOSO (Honest),MLP (PyTorch),ECG + EDA,83.78,81.11,78.77,81.11,79.7,92.11
+LOSO (Honest),TSK-HDAMF (K=6),ECG,78.98,75.82,73.68,75.82,74.44,89.17
+LOSO (Honest),TSK-HDAMF (K=6),EDA,76.49,71.52,70.0,71.52,70.52,84.96
+LOSO (Honest),TSK-HDAMF (K=6),ECG + EDA,86.85,83.95,82.3,83.95,83.04,92.28
+LOSO (Honest),"Hybrid Deep-TSK (d=8, K=6)",ECG,75.82,73.83,71.09,73.83,71.72,88.35
+LOSO (Honest),"Hybrid Deep-TSK (d=8, K=6)",EDA,77.64,72.6,71.91,72.6,72.14,86.55
+LOSO (Honest),"Hybrid Deep-TSK (d=8, K=6)",ECG + EDA,84.07,81.48,79.55,81.48,80.32,89.57

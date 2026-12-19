@@ -1,0 +1,4 @@
+Protocol,Model,Modality,Accuracy,Balanced_Acc,Macro_Precision,Macro_Recall,Macro_F1,ROC_AUC_OvR
+LOSO (Honest),MLP (PyTorch),ECG,77.06,75.12,72.3,75.12,73.01,89.99
+LOSO (Honest),MLP (PyTorch),EDA,76.78,72.89,70.81,72.89,71.5,87.09
+LOSO (Honest),MLP (PyTorch),ECG + EDA,83.78,81.11,78.77,81.11,79.7,92.11
